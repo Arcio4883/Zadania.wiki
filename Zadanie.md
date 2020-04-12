@@ -36,7 +36,7 @@ int silnia(int liczba) {
     int wynik = 1;
     for (int i=1; i<=liczba; i++) {
         wynik *= i;
-        cout<<wynik;
+        cout<<wynik<<endl;
     }
     return wynik;
 }
