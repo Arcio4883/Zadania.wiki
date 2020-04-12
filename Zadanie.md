@@ -26,3 +26,24 @@ Widzimy, że przy wejściu 20 nasz program wyrzuca:
 `
 -2102132736
 `
+Zaobserwujmy wartości zmiennej wynik:
+``` cpp
+#include <iostream>
+
+using namespace std;
+
+int silnia(int liczba) {
+    int wynik = 1;
+    for (int i=1; i<=liczba; i++) {
+        wynik *= i;
+        cout<<wynik;
+    }
+    return wynik;
+}
+
+int main() {
+    int liczba;
+    cin>>liczba;
+    cout<<silnia(liczba);
+}
+```
