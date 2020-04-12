@@ -60,3 +60,5 @@ body {
 }
 
 ```
+By widzieć na bierząco co robimy wystarczy odpalić Inspector w przeglądarce i podglądać co potrzebujemy.
+![](https://i.imgur.com/0c8qmkD.png)
