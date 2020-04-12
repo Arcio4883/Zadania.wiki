@@ -1,5 +1,5 @@
 W HTML, będziemy korzystać ze zwykłej konsoli jaką posiada każda przeglądarka. Jest to bardzo prosty proces. Możemy przejrzeć każdy blok jaki stworzyliśmy w języku html i zobaczyć jakie dajemy mu klasy oraz jakie parametry.
-Przykładowy kod:
+Przykładowy kod HTML i CSS:
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -21,4 +21,42 @@ Przykładowy kod:
     </div>
 </body>
 </html>
+```
+``` css
+* {
+    box-sizing: border-box;
+}
+
+.centruj {
+    text-align: center;
+}
+
+body {
+    margin: 0;
+}
+
+.pudelko {
+    height: 250px;
+    width: 250px;
+}
+
+.wnetrze {
+    border: 10px black solid;
+}
+
+.wnetrze1 {
+    border: 10px red solid;
+    height: 100%;
+}
+
+.wnetrze2 {
+    border: 10px purple solid;
+    height: 100%;
+}
+
+.tresci {
+    display: flex;
+    justify-content: center;
+}
+
 ```
