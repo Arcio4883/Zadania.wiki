@@ -3,15 +3,15 @@ Najprostszym i najbardziej prymitywnym sposobem na debugowanie kodu jest poprzez
 ``` cpp
 
 #include <iostream>
-#include <string>
 
 using namespace std;
 
 int silnia(int liczba) {
-    if (liczba <= 1) {
-        return 1;
+    int wynik = 1;
+    for (int i=1; i<=liczba; i++) {
+        wynik *= i;
     }
-    return liczba * silnia(liczba - 1);
+    return wynik;
 }
 
 int main() {
