@@ -1,1 +1,3 @@
-W niektórych będę korzystał z lekkiego edytora, Visual Studio Code. Moim zdaniem jest to bardzo dobry wybór, sam edytor zawiera wtyczkę, która umożliwia debugowanie większości języków programowania.
+# Debugowanie w językach - Python, JavaScript, C++, HTML
+
+W przykładzie będę korzystał z lekkiego edytora, Visual Studio Code. Moim zdaniem jest to bardzo dobry wybór, sam edytor zawiera wtyczkę, która umożliwia debugowanie większości języków programowania.
