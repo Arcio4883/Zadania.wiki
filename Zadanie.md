@@ -1,3 +1,5 @@
+Najprostszym i najbardziej prymitywnym sposobem na debugowanie kodu jest poprzez korzystanie z funkcji wypisania. W języku c++ będzie to funkcja std::cout znajdująca się w bibliotece iostream. Jest to przydatny sposób gdy nasz kod nie jest na tyle złożony i debugujemy konkretną wartość. Weźmy kod obliczający silnie z liczby. Kod będziemy debugować dla liczby 20.
+
 ``` cpp
 
 #include <iostream>
@@ -19,3 +21,8 @@ int main() {
 }
 
 ```
+
+Widzimy, że przy wejściu 20 nasz program wyrzuca:
+`
+-2102132736
+`
