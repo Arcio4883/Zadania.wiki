@@ -73,7 +73,7 @@ Iteracja nr. 19 Wynik - 109641728
 Iteracja nr. 20 Wynik - -2102132736
 -2102132736
 ```
-Widzimy, że od pewnych wartości nasza zmienna się przekręca, naruszyliśmy limit inta, zatem prostym rozwiązaniem problemu może być ustawienie zmiennym odpowiedniego typu.
+Widzimy, że od pewnych wartości nasza zmienna się przekręca, naruszyliśmy limit inta, zatem prostym rozwiązaniem problemu może być ustawienie zmiennym odpowiedniego typu, żeby wytrzymał wejście dla 20. Z kolei dla coraz większego wejścia niestety będziemy mieli problemy dla typu danych nawet unsigned long long. Będziemy musieli zmienić sposób obliczania tej silni, ponieważ w odróżnieniu od pythona, c++ ma limity dla liczb.
 ``` cpp
 #include <iostream>
 
