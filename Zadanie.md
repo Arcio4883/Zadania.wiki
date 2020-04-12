@@ -50,7 +50,7 @@ int main() {
 ```
 Wynik programu to:
 
-''' 
+```
 Iteracja nr. 1 Wynik - 1
 Iteracja nr. 2 Wynik - 2
 Iteracja nr. 3 Wynik - 6
@@ -72,3 +72,4 @@ Iteracja nr. 18 Wynik - -898433024
 Iteracja nr. 19 Wynik - 109641728
 Iteracja nr. 20 Wynik - -2102132736
 -2102132736
+```
