@@ -47,3 +47,5 @@ function whoAreYou() {
     alert(text);
 }
 ```
+Po kliknięciu przycisku akcja dostajemy następujący ekran:
+![](https://i.imgur.com/ZLSmdGB.png)
