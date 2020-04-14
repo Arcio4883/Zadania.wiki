@@ -1,7 +1,7 @@
 JavaScript to język używany w aplikacjach internetowych. Służy do wywoływania funkcji przeglądarki.
 W przykładzie wyświetlimy alert i pokażemy funkcje debugger, która jest bardzo przydatna w codziennym debugowaniu. CSS został pominięty w tym przykładzie.
 
-Kod html:
+Kod HTML:
 ``` html
 <!DOCTYPE html>
 <html lang="en">
@@ -22,4 +22,14 @@ Kod html:
 </body>
 </html>
 
+```
+
+``` js
+
+function whoAreYou() {
+    imie = document.getElementById('imie').value;
+    wiek = document.getElementById('wiek').value;
+    text = imie + wiek;
+    alert(text);
+}
 ```
