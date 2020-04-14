@@ -29,7 +29,7 @@ Kod HTML:
 function whoAreYou() {
     imie = document.getElementById('imie').value;
     wiek = document.getElementById('wiek').value;
-    text = imie + wiek;
+    text = 'Witaj - ' + imie + ' - ' + wiek + ' lat';
     alert(text);
 }
 ```
