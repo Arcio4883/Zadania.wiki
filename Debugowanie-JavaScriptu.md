@@ -52,3 +52,5 @@ Po kliknięciu przycisku akcja dostajemy następujący ekran:
 
 Możemy swobodnie poruszać się po zmiennych w zakresie funkcji oraz dostęp do this.
 ![](https://i.imgur.com/x7xK2XI.png)
+
+W ten sposób w prosty sposób wiemy co dzieje się w naszym programie. Możemy zatrzymać się w dowolnym miejscu i przeanalizować nasz kod podczas wywoływania nowych akcji na stronie.
