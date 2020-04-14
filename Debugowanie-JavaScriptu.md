@@ -14,7 +14,7 @@ Kod HTML:
 </head>
 <body>
     <div class="kontener">
-        <h3>Wpisz swoje imie</h3>
+        <h3>Wpisz swoje imie i wiek</h3>
         <input type="text" id="imie">
         <input type="number" id="wiek">
         <button onclick="whoAreYou()">Akcja!</button>
