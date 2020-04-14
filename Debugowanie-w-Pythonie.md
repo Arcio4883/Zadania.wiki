@@ -46,7 +46,7 @@ Wszystko wskazuje na to, że problem zaczyna się w w pierwszym wywołaniu funkc
  
 Ustawiamy zatem tak zwane breakpointy w poszczególnych operacjach tej funkcji.
 Powinniśmy otrzymać coś takiego.
-![](https://i.imgur.com/KpUfogP.png)
+![](https://i.imgur.com/AtdNF3P.png)
 Następnie odpalamy Debug and Run. Procedure te będziemy powtarzać także w innych językach tutaj zaprezentowanych.
 Otrzymujemy widok:
 ![](https://i.imgur.com/azAZpsC.png)
