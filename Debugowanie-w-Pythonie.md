@@ -47,9 +47,9 @@ Wszystko wskazuje na to, że problem zaczyna się w w pierwszym wywołaniu funkc
 Ustawiamy zatem tak zwane breakpointy w poszczególnych operacjach tej funkcji.
 Powinniśmy otrzymać coś takiego.
 ![](https://i.imgur.com/AtdNF3P.png)
-Następnie odpalamy Debug and Run. Procedure te będziemy powtarzać także w innych językach tutaj zaprezentowanych.
+Następnie odpalamy Debug with Python. Procedure te możemy powtarzać dla innych języków.
 Otrzymujemy widok:
-![](https://i.imgur.com/azAZpsC.png)
+![](https://i.imgur.com/Ahanpu0.png)
 Po lewej stronie dostajemy listę zmiennych, ustawione breakpointy. Z kolei do góry możemy przewijać działanie naszego programu. Przewijamy aż do momentu wykrzaczenia się.
 ![](https://i.imgur.com/fGKbUMw.png)
 Mamy to! W momencie fora, liste którą chcemy przejść jest Nonem. Wychodzi na to, że funkcja pobierz_z_bazy zwraca Nona bo nie ma elementów, zatem musimy się zabezpieczyć przed Nonem w funkcji zaczynajace_na. Bardzo łatwo rozwiązaliśmy problem naszego programu.
