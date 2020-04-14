@@ -49,3 +49,6 @@ function whoAreYou() {
 ```
 Po kliknięciu przycisku akcja dostajemy następujący ekran:
 ![](https://i.imgur.com/ZLSmdGB.png)
+
+Możemy swobodnie poruszać się po zmiennych w zakresie funkcji oraz dostęp do this.
+![](https://i.imgur.com/x7xK2XI.png)
