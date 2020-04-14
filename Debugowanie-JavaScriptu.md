@@ -33,3 +33,17 @@ function whoAreYou() {
     alert(text);
 }
 ```
+
+Dodajmy do naszego kodu następujący kawałek:
+
+``` js
+
+
+function whoAreYou() {
+    imie = document.getElementById('imie').value;
+    wiek = document.getElementById('wiek').value;
+    text = 'Witaj - ' + imie + ' - ' + wiek + ' lat';
+    debugger;
+    alert(text);
+}
+```
