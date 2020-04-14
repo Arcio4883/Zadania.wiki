@@ -1,1 +1,1 @@
-Welcome to the Zadania wiki!
+Proszę zacząc od Wstępu.
