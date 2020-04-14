@@ -42,7 +42,7 @@ Traceback (most recent call last):
     for napis in lista:
 TypeError: 'NoneType' object is not iterable
 ```
-Wszystko wskazuje na to, że problem zaczyna się w w pierwszym wywołaniu funkcji zaczynajace_na. Wybieramy z lewego menu: ![](https://i.imgur.com/1aiWULw.png)
+Wszystko wskazuje na to, że problem zaczyna się w w pierwszym wywołaniu funkcji zaczynajace_na. Wybieramy z lewego menu: ![](https://i.imgur.com/AtdNF3P.png)
  
 Ustawiamy zatem tak zwane breakpointy w poszczególnych operacjach tej funkcji.
 Powinniśmy otrzymać coś takiego.
